@@ -2925,6 +2925,11 @@
       "source_id": "techcrunch-ai",
       "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
       "first_seen_at": "2026-12-03 02:11:54 GMT+7"
+    },
+    "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens": {
+      "source_id": "techcrunch-ai",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "first_seen_at": "2026-12-03 02:31:54 GMT+7"
     }
   }
 }
