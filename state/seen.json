@@ -2880,6 +2880,11 @@
       "source_id": "techcrunch-ai",
       "title": "AWS is making Anthropic Claude available on-premises for the first time",
       "first_seen_at": "2026-12-02 21:02:32 GMT+7"
+    },
+    "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus": {
+      "source_id": "techcrunch-ai",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "first_seen_at": "2026-12-02 21:36:27 GMT+7"
     }
   }
 }
