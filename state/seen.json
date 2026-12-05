@@ -3460,6 +3460,11 @@
       "source_id": "cafef-taichinh-nganhang",
       "title": "Giá vàng miếng, vàng nhẫn trơn ngày 6/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu và Phú Quý",
       "first_seen_at": "2026-12-06 03:22:51 GMT+7"
+    },
+    "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat": {
+      "source_id": "techcrunch-ai",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "first_seen_at": "2026-12-06 03:26:14 GMT+7"
     }
   }
 }
