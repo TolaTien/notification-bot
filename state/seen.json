@@ -3705,6 +3705,16 @@
       "source_id": "cafef-taichinh-nganhang",
       "title": "Tín dụng tiến sát mục tiêu tăng trưởng 15%",
       "first_seen_at": "2026-12-07 20:11:01 GMT+7"
+    },
+    "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses": {
+      "source_id": "techcrunch-ai",
+      "title": "DoorDash data breach leaks over 273M users’ addresses",
+      "first_seen_at": "2026-12-07 21:35:53 GMT+7"
+    },
+    "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version": {
+      "source_id": "techcrunch-ai",
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "first_seen_at": "2026-12-07 21:35:53 GMT+7"
     }
   }
 }
