@@ -4030,6 +4030,16 @@
       "source_id": "cafef-taichinh-nganhang",
       "title": "Tỷ giá USD tại các ngân hàng hạ nhiệt",
       "first_seen_at": "2026-12-09 10:26:30 GMT+7"
+    },
+    "https://cafef.vn/gia-vang-giam-1-trieu-dong-luong-188261209093332427.chn": {
+      "source_id": "cafef-taichinh-nganhang",
+      "title": "Giá vàng giảm 1 triệu đồng/lượng",
+      "first_seen_at": "2026-12-09 10:31:29 GMT+7"
+    },
+    "https://vnexpress.net/ben-trong-trung-tam-du-lieu-ai-cua-viettel-5153935.html": {
+      "source_id": "vnexpress-congnghe",
+      "title": "Bên trong trung tâm dữ liệu AI của Viettel",
+      "first_seen_at": "2026-12-09 10:31:29 GMT+7"
     }
   }
 }
