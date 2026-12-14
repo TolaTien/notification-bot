@@ -4820,6 +4820,11 @@
       "source_id": "cafef-vimo",
       "title": "Hai thủ tục đăng ký thuế được đơn giản hoá",
       "first_seen_at": "2026-12-14 09:01:53 GMT+7"
+    },
+    "https://daotao.ptit.edu.vn/quy-che-dao-tao-trinh-do-dai-hoc-theo-tin-chi": {
+      "source_id": "ptit-daotao",
+      "title": "Quy chế đào tạo trình độ đại học theo tín chỉ",
+      "first_seen_at": "2026-12-14 10:06:02 GMT+7"
     }
   }
 }
