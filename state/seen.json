@@ -7340,6 +7340,11 @@
       "source_id": "cafef-taichinh-nganhang",
       "title": "Giá vàng miếng, vàng nhẫn trơn đầu giờ sáng 28/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
       "first_seen_at": "2026-12-28 01:12:10 GMT+7"
+    },
+    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography": {
+      "source_id": "techcrunch-ai",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "first_seen_at": "2026-12-28 02:36:32 GMT+7"
     }
   }
 }
